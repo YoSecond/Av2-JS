@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style2.css">
+<link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
+<title>Doações - RECOMEÇO</title>
+</head>
+<body>
+    <img class="logo" src="img/banner.png" alt="Banner da ONG Recomeço">
+    <header class="menu-inicio">
+        <nav>
+            <ul>
+                <li><a href="index.html#sobre">Sobre nós</a></li>
+                <li><a href="index.html#contatos">Contatos</a></li>
+                <li><a href="index.html#historia">História</a></li>
+                <li><a href="doacoes.html" class="ativo">Doações</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="intro">
+            <h1>Doações</h1>
+            <h4>Cada valor ajuda alguém a recomeçar.</h4>
+            <p>Simule sua doação, veja o impacto que ela gera e acompanhe a cotação do dia.</p>
+        </section>
+        <section class="first-page">
+            <div class="bloco">
+                <h2>Simule sua doação</h2>
+                <form id="form-doacao" novalidate>
+                    <label for="nome">Seu nome</label>
+                    <input type="text" id="nome" placeholder="Digite seu nome">
+                    <label for="valor">Valor em reais (R$)</label>
+                    <input type="number" id="valor" min="1" step="0.01" placeholder="Ex: 50">
+                    <div class="valores-rapidos">
+                        <button type="button" class="valor-rapido" data-valor="25">R$ 25</button>
+                        <button type="button" class="valor-rapido" data-valor="50">R$ 50</button>
+                        <button type="button" class="valor-rapido" data-valor="100">R$ 100</button>
+                        <button type="button" class="valor-rapido" data-valor="250">R$ 250</button>
+                    </div>
+                    <label for="moeda">Ver arrecadação em</label>
+                    <select id="moeda">
+                        <option value="USD">Dólar (USD)</option>
+                        <option value="EUR">Euro (EUR)</option>
+                    </select>
+                    <button type="submit" class="link-cartao">Calcular doação</button>
+                </form>
+                <div id="resultado"></div>
+            </div>
+            <div class="bloco">
+                <h2>Cotações em tempo real</h2>
+                <p id="status-cotacao">Carregando cotações...</p>
+                <div class="tabela-scroll">
+                    <table id="tabela-cotacoes">
+                        <thead>
+                            <tr><th>Moeda</th><th>Compra</th><th>Máx.</th><th>Mín.</th><th>Variação</th></tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+                <button type="button" id="btn-atualizar" class="link-cartao">Atualizar cotações</button>
+            </div>
+        </section>
+        <h6>“Mais que abrigo, uma oportunidade de recomeçar.”</h6>
+        <footer>
+            &copy; Todos os direitos reservados para Ong RECOMEÇO 2026 - 2028
+        </footer>
+    </main>
+    <script src="js/script.js"></script>
+    <script src="js/doacoes.js"></script>
+</body>
+</html>
